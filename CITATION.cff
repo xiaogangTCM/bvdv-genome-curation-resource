@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+title: "BVDV genome curation resource"
+message: "Please cite the Zenodo dataset archive when using this release."
+type: software
+version: "1.8.0"
+date-released: "2026-05-07"
+authors:
+  - family-names: Hao
+    given-names: Xiaogang
+  - family-names: Li
+    given-names: Cong
+  - family-names: Mo
+    given-names: Yongli
+  - family-names: Liu
+    given-names: Zhijie
+  - family-names: Fan
+    given-names: Yachao
+  - family-names: Bai
+    given-names: Zhiwen
+  - family-names: Liu
+    given-names: Yongjie
+  - family-names: Cao
+    given-names: Xiaoan
+license: MIT
+repository-code: "https://github.com/xiaogangTCM/bvdv-genome-curation-resource"
+references:
+  - type: dataset
+    title: "Accession-audited BVDV genome curation resource"
+    doi: "10.5281/zenodo.20056093"
+    url: "https://zenodo.org/records/20056093"
+keywords:
+  - BVDV
+  - pestivirus
+  - genome curation
+  - accession audit
+  - phylogenetic placement

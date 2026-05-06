@@ -1,0 +1,6 @@
+biopython
+matplotlib
+numpy
+pandas
+python-docx
+scipy
